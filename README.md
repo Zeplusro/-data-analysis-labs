@@ -17,6 +17,7 @@ python exp4.py
 python exp5.py
 python final.py
 feats.py 为公共特征提取模块。final.py 的画图部分需要 NotoSansCJK 中文字体；如本地字体路径不同，请按实际环境调整。早期改进过程以实际保存的实验代码和运行记录为准。
+注：1.py是可独立运行版本
 实验四：变压器油温预测
 目录：`Experiment04_Oil_Temperature`
 将课程提供的 train_x.npy、train_y.npy、test_x.npy、sample_submission.csv 放在代码同目录。
