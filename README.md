@@ -9,10 +9,13 @@
 实验三：长尾图像分类
 目录：`Experiment03_LongTail_Classification`
 将课程图像数据及 train.csv、sample_submission.csv 按源码要求放在 pkg 目录中，建立 out 和 fig 输出目录。按顺序运行：
-1. python load.py（读取图像）
-2. python exp1.py（初期交叉验证）
-3. python exp4.py（特征学习与集成对照）
-4. python final.py（生成最终预测和实验图）
+python load.py
+python exp1.py
+python exp2.py
+python exp3.py
+python exp4.py
+python exp5.py
+python final.py
 feats.py 为公共特征提取模块。final.py 的画图部分需要 NotoSansCJK 中文字体；如本地字体路径不同，请按实际环境调整。早期改进过程以实际保存的实验代码和运行记录为准。
 实验四：变压器油温预测
 目录：`Experiment04_Oil_Temperature`
